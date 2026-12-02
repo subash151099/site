@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Subash Chandra Bose R — Data Analyst / Technical Support Engineer</title>
-<meta name="description" content="Portfolio of Subash Chandra Bose R — Data Analyst & Technical Support Team Lead. Power BI, SQL, Excel, Python.">
+<title>Subash Chandra Bose R — Data Analyst | Technical Support Team Lead | ICEGATE &amp; Customs Operations</title>
+<meta name="description" content="Portfolio of Subash Chandra Bose R — Data Analyst, Technical Support Team Lead and ICEGATE &amp; Customs Portal Operations (EXIM Filing Executive). Power BI, SQL, Excel, Python.">
 
 <!-- Bootstrap 5 -->
 <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
@@ -300,9 +300,26 @@ footer{
 @media (max-width: 991px){
   .hero-section{padding:130px 0 60px;}
 }
+
+/* ADDITIONS */
+.skip-link{position:absolute;left:-999px;top:8px;background:var(--teal);color:#06141f;padding:8px 14px;border-radius:6px;z-index:2000;text-decoration:none;font-weight:600;}
+.skip-link:focus{left:8px;}
+a:focus-visible,button:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:4px;}
+section[id]{scroll-margin-top:70px;}
+.nav-link-custom.active{color:var(--teal) !important;}
+.hero-domain{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;}
+.domain-card,.project-card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:28px;height:100%;transition:border-color .2s, transform .2s;}
+.domain-card:hover,.project-card:hover{border-color:rgba(45,212,191,.5);transform:translateY(-3px);}
+.domain-icon{width:42px;height:42px;border-radius:8px;display:flex;align-items:center;justify-content:center;background:rgba(45,212,191,.1);border:1px solid rgba(45,212,191,.25);margin-bottom:16px;}
+.domain-title{font-size:1.15rem;font-weight:600;margin-bottom:14px;}
+.project-badge{font-family:'JetBrains Mono',monospace;font-size:0.68rem;color:var(--amber);border:1px solid rgba(245,166,35,.4);padding:3px 9px;border-radius:100px;display:inline-block;margin-bottom:14px;letter-spacing:.05em;text-transform:uppercase;}
+.project-card p{color:var(--text-dim);font-size:0.92rem;line-height:1.7;margin:10px 0 0;}
+.contact-panel .section-title{max-width:760px;margin:0 auto;}
+@media (max-width:575px){.contact-panel{padding:40px 20px;}.contact-item{width:100%;justify-content:center;word-break:break-all;}.hero-section{padding:115px 0 50px;}section{padding:64px 0;}}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#about">Skip to content</a>
 
 <!-- NAV -->
 <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
@@ -318,6 +335,8 @@ footer{
       <ul class="navbar-nav align-items-lg-center gap-1">
         <li class="nav-item"><a class="nav-link nav-link-custom" href="#about">About</a></li>
         <li class="nav-item"><a class="nav-link nav-link-custom" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#domain">Domain</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#projects">Projects</a></li>
         <li class="nav-item"><a class="nav-link nav-link-custom" href="#skills">Skills</a></li>
         <li class="nav-item"><a class="nav-link nav-link-custom" href="#education">Education</a></li>
         <li class="nav-item ms-lg-2 mt-2 mt-lg-0"><a class="btn-signal" href="#contact">Get in touch</a></li>
@@ -334,9 +353,14 @@ footer{
     <div class="row align-items-center g-5">
       <div class="col-lg-6">
         <div class="status-pill"><span class="dot-live"></span> AVAILABLE FOR NEW OPPORTUNITIES</div>
-        <div class="eyebrow">Data Analyst · Technical Support Team Lead</div>
+        <div class="eyebrow">Data Analyst · Technical Support Team Lead · EXIM Filing Executive</div>
         <h1 class="hero-name">Subash Chandra Bose R</h1>
         <p class="hero-role">I turn call-center noise — call logs, SLA timers, ticket queues — into dashboards leadership actually reads.</p>
+        <div class="hero-domain">
+          <span class="tag-chip">ICEGATE &amp; Customs Portal Operations</span>
+          <span class="tag-chip">eRoyal IMPEX</span>
+          <span class="tag-chip">Power BI · SQL · Excel · Python</span>
+        </div>
         <div class="hero-actions">
           <a href="mailto:subash15101999@gmail.com" class="btn-primary-custom">
             Email me
@@ -362,7 +386,7 @@ footer{
           <div class="kpi-grid">
             <div class="kpi-card">
               <div class="kpi-label">Experience</div>
-              <div class="kpi-value teal"><span class="counter" data-target="2" data-suffix="+ yrs">0</span></div>
+              <div class="kpi-value teal"><span class="counter" data-target="4" data-suffix="+ yrs">0</span></div>
             </div>
             <div class="kpi-card">
               <div class="kpi-label">Dashboards shipped</div>
@@ -370,7 +394,7 @@ footer{
             </div>
             <div class="kpi-card">
               <div class="kpi-label">Reports / month</div>
-              <div class="kpi-value amber"><span class="counter" data-target="30" data-suffix="+">0</span></div>
+              <div class="kpi-value amber"><span class="counter" data-target="5" data-suffix="+">0</span></div>
             </div>
             <div class="kpi-card">
               <div class="kpi-label">Core stack</div>
@@ -399,8 +423,8 @@ footer{
       <h2 class="section-title">Support engineer by training, analyst by instinct.</h2>
     </div>
     <p class="about-text reveal">
-      Data Analyst with a Master's degree in Data Science and over 2+ years of professional experience, including
-      progression from Technical Support Engineer to Data Analyst. Strong expertise in data analysis, dashboard
+      Data Analyst with a Master's degree in Data Science and over 4+ years of professional experience, including
+      progression from Technical Support Engineer to Data Analyst &amp; Technical Support Team Lead. Strong expertise in data analysis, dashboard
       creation, and reporting using Power BI, SQL, Excel, and Python. Proven ability to transform raw data into
       actionable insights, support business decision-making, and collaborate with stakeholders across functions.
       Brings a customer-centric mindset, strong problem-solving skills, and adaptability to work across multiple
@@ -423,13 +447,15 @@ footer{
         <div class="exp-card">
           <div class="exp-date">Nov 2023 — Present</div>
           <div class="exp-role">Data Analyst &amp; Technical Support Team Lead</div>
-          <div class="exp-company">eRoyal Tech Systems Pvt. Ltd. · Ekkatuthangal, Chennai — <a href="https://www.royaltechsystems.co.in/" target="_blank" rel="noopener">royaltechsystems.co.in</a></div>
+          <div class="exp-company">eRoyal Tech Systems Pvt. Ltd. · Ekkatuthangal, Chennai — <a href="https://eroyal.ai/" target="_blank" rel="noopener">eroyal.ai</a></div>
           <ul class="exp-list">
             <li>Lead and coordinate the Technical Support team, working closely with support agents and the development team</li>
             <li>Handle Level-2 operations and manage premium customer support</li>
             <li>Create daily and monthly call performance reports; analyze call data using Google Sheets, Tata Smartflo and SARV</li>
             <li>Design and develop Power BI dashboards for technical support tracking, sales performance, dev work tracking and accounts reporting</li>
+            <li>Provide work guidance and mentoring to support agents, and monitor agent calls</li>
             <li>Collect and analyze ICEGATE portal data for eRoyal software</li>
+            <li>Prepare presentations (PPTs) and maintain technical documentation</li>
             <li>Built two internal web apps (pre-launch): an eRoyal Support Chatbot and a Call Status Tracking application, using Python, Flask, HTML, CSS, Bootstrap and JavaScript</li>
           </ul>
           <div class="tag-row">
@@ -437,6 +463,8 @@ footer{
             <span class="tag-chip">SQL</span>
             <span class="tag-chip">Google Sheets</span>
             <span class="tag-chip">Flask</span>
+            <span class="tag-chip">Python</span>
+            <span class="tag-chip">ICEGATE</span>
             <span class="tag-chip">Team Leadership</span>
           </div>
         </div>
@@ -447,7 +475,7 @@ footer{
         <div class="exp-card">
           <div class="exp-date">Nov 2022 — Oct 2023</div>
           <div class="exp-role">Technical Support Engineer</div>
-          <div class="exp-company">eRoyal Tech Systems Pvt. Ltd. · Ekkatuthangal, Chennai — <a href="https://www.royaltechsystems.co.in/" target="_blank" rel="noopener">royaltechsystems.co.in</a></div>
+          <div class="exp-company">eRoyal Tech Systems Pvt. Ltd. · Ekkatuthangal, Chennai — <a href="https://eroyal.ai/" target="_blank" rel="noopener">eroyal.ai</a></div>
           <ul class="exp-list">
             <li>Handled customer support calls and provided issue resolution</li>
             <li>Gained hands-on experience in call handling and basic SLA operations</li>
@@ -467,7 +495,7 @@ footer{
         <div class="exp-card">
           <div class="exp-date">Mar 2022 — Jun 2022 · Internship</div>
           <div class="exp-role">Project Trainee</div>
-          <div class="exp-company">NCMRWF · A-50, Sector-62, Noida, UP — <a href="https://www.ncmrwf.gov.in/" target="_blank" rel="noopener">ncmrwf.gov.in</a></div>
+          <div class="exp-company">NCMRWF · A-50, Sector-62, Noida, UP — <a href="https://nwp.ncmrwf.gov.in/" target="_blank" rel="noopener">NCMRWF</a></div>
           <ul class="exp-list">
             <li>Worked on data preprocessing, analysis and visualization of weather-related datasets during Master's in Data Science</li>
             <li>Used Python for data cleaning, exploratory data analysis, and identifying patterns in large datasets</li>
@@ -484,11 +512,81 @@ footer{
   </div>
 </section>
 
+<!-- DOMAIN -->
+<section id="domain" class="section-border-top">
+  <div class="container container-main">
+    <div class="section-head reveal">
+      <div class="eyebrow">03 — Domain Expertise</div>
+      <h2 class="section-title">ICEGATE, customs and EXIM filing — hands-on.</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-6 reveal">
+        <div class="domain-card">
+          <div class="domain-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3 class="domain-title">ICEGATE &amp; Customs Operations</h3>
+          <ul class="exp-list" style="margin-top:0;">
+            <li>ICEGATE Registration and AD Code Registration</li>
+            <li>GST Integration and Configuration</li>
+            <li>ICEGATE Status Tracking and Verification</li>
+            <li>Amendment, Supplementary and Deletion Processes in ICEGATE</li>
+            <li>Out of Charge (OOC) Cancellation Process</li>
+            <li>Digital Signature Certificate (DSC) Registration and Updation</li>
+            <li>PKI Component Installation and Configuration</li>
+            <li>Child Key Permission Management (Parent License Authorization)</li>
+            <li>Indian Customs Duty Calculation Operations</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-6 reveal">
+        <div class="domain-card">
+          <div class="domain-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg></div>
+          <h3 class="domain-title">eRoyal IMPEX — Import &amp; Export Operations</h3>
+          <ul class="exp-list" style="margin-top:0;">
+            <li>Import and Export Documentation and Filing</li>
+            <li>SEZ Import and Export Filing</li>
+            <li>Amendment, Supplementary and Deletion Processes in eRoyal IMPEX</li>
+            <li>Import and Export Job Processing and Management</li>
+            <li>Customs Documentation and Compliance Support</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section-border-top">
+  <div class="container container-main">
+    <div class="section-head reveal">
+      <div class="eyebrow">04 — Projects</div>
+      <h2 class="section-title">Internal tools I built.</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 reveal">
+        <div class="project-card">
+          <span class="project-badge">Internal · Pre-launch</span>
+          <h3 class="domain-title" style="margin-bottom:0;">eRoyal Support Chatbot</h3>
+          <p>A customer-facing support chatbot developed for eRoyal, built as an internal web application.</p>
+          <div class="tag-row"><span class="tag-chip">Python</span><span class="tag-chip">Flask</span><span class="tag-chip">HTML</span><span class="tag-chip">CSS</span><span class="tag-chip">Bootstrap</span><span class="tag-chip">JavaScript</span></div>
+        </div>
+      </div>
+      <div class="col-md-6 reveal">
+        <div class="project-card">
+          <span class="project-badge">Internal · Pre-launch</span>
+          <h3 class="domain-title" style="margin-bottom:0;">Call Status Tracking Web Application</h3>
+          <p>A web application for support agents to track call status, supporting day-to-day technical support operations.</p>
+          <div class="tag-row"><span class="tag-chip">Python</span><span class="tag-chip">Flask</span><span class="tag-chip">HTML</span><span class="tag-chip">CSS</span><span class="tag-chip">Bootstrap</span><span class="tag-chip">JavaScript</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- SKILLS -->
 <section id="skills" class="section-border-top">
   <div class="container container-main">
     <div class="section-head reveal">
-      <div class="eyebrow">03 — Skills</div>
+      <div class="eyebrow">05 — Skills</div>
       <h2 class="section-title">The toolkit behind the reports.</h2>
     </div>
 
@@ -547,6 +645,10 @@ footer{
             <span class="tag-chip">Team Coordination</span>
             <span class="tag-chip">SOP Documentation</span>
             <span class="tag-chip">Stakeholder Presentations</span>
+            <span class="tag-chip">Call Data Analysis</span>
+            <span class="tag-chip">Work Allocation &amp; Agent Guidance</span>
+            <span class="tag-chip">Cross-team Collaboration</span>
+            <span class="tag-chip">Internal Tool Development</span>
           </div>
         </div>
 
@@ -556,7 +658,8 @@ footer{
             <div class="platform-card">Tata Smartflo</div>
             <div class="platform-card">SARV Software</div>
             <div class="platform-card">ICEGATE Portal</div>
-            <div class="platform-card">CRM Systems</div>
+            <div class="platform-card">CRM / Call Mgmt Systems</div>
+            <div class="platform-card">Acefone</div>
           </div>
         </div>
 
@@ -577,7 +680,7 @@ footer{
 <section id="education" class="section-border-top">
   <div class="container container-main">
     <div class="section-head reveal">
-      <div class="eyebrow">04 — Education</div>
+      <div class="eyebrow">06 — Education</div>
       <h2 class="section-title">Academic record.</h2>
     </div>
     <div class="row g-4">
@@ -605,7 +708,7 @@ footer{
 <section id="contact" class="section-border-top">
   <div class="container container-main">
     <div class="contact-panel reveal">
-      <div class="eyebrow" style="justify-content:center;">05 — Contact</div>
+      <div class="eyebrow" style="justify-content:center;">07 — Contact</div>
       <h2 class="section-title">Let's talk data, dashboards, or your support ops.</h2>
       <p class="about-text" style="margin:16px auto 0; text-align:center;">Open to Data Analyst and BI roles. Based in Chennai, Tamil Nadu — happy to work remote or on-site.</p>
       <div class="contact-grid">
@@ -621,7 +724,7 @@ footer{
           <svg width="16" height="16" viewBox="0 0 24 24" fill="#2DD4BF"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.2-3.1-.12-.29-.52-1.47.12-3.06 0 0 .98-.31 3.2 1.18.93-.26 1.93-.39 2.93-.39s2 .13 2.93.39c2.22-1.49 3.2-1.18 3.2-1.18.64 1.59.24 2.77.12 3.06.75.81 1.2 1.84 1.2 3.1 0 4.43-2.7 5.4-5.28 5.69.42.36.78 1.07.78 2.15v3.19c0 .3.21.66.79.55C20.71 21.39 24 17.09 24 12c0-6.27-5.23-11.5-12-11.5z"/></svg>
           github.com/subash151099
         </a>
-        <a class="contact-item" href="https://linkedin.com/in/subash-chandra-boser-b977a6201/" target="_blank" rel="noopener">
+        <a class="contact-item" href="https://www.linkedin.com/in/subash-chandra-bose-r-b977a6201/" target="_blank" rel="noopener">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="#2DD4BF"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
           LinkedIn Profile
         </a>
@@ -694,6 +797,17 @@ const skillObserver = new IntersectionObserver((entries) => {
   });
 }, {threshold:0.3});
 skillBars.forEach(bar => skillObserver.observe(bar));
+
+// Active nav highlight
+const navLinks = document.querySelectorAll('#navMain .nav-link-custom');
+const secObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + entry.target.id));
+    }
+  });
+}, {rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('section[id]').forEach(sec => secObserver.observe(sec));
 
 // Close mobile nav on link click
 document.querySelectorAll('#navMain .nav-link-custom, #navMain .btn-signal').forEach(link => {
